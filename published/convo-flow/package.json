@@ -1,0 +1,54 @@
+{
+  "name": "convo-flow",
+  "version": "0.1.0",
+  "description": "Progressive conversation state machine for multi-step support flows. Build intelligent chatbots that never get stuck in loops.",
+  "keywords": [
+    "conversation",
+    "chatbot",
+    "state-machine",
+    "flow",
+    "support",
+    "diagnostics",
+    "progressive",
+    "ai",
+    "customer-service",
+    "troubleshooting",
+    "typescript"
+  ],
+  "author": "Scott Allen",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/convo-flow.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/convo-flow/issues"
+  },
+  "homepage": "https://github.com/yourusername/convo-flow#readme",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.9.0"
+  }
+}

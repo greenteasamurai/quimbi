@@ -1,0 +1,94 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.venv/
+venv/
+ENV/
+env/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+.eggs/
+*.egg
+*.whl
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# Testing
+coverage/
+.nyc_output/
+.pytest_cache/
+.tox/
+htmlcov/
+
+# TypeScript
+*.tsbuildinfo
+*.tgz
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache
+.cache/
+.parcel-cache/
+.next/
+out/
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Claude scratchpad (session-specific)
+/Users/scottallen/.claude/
+
+# Model files (too large for git)
+*.pkl
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.pb
+*.safetensors
+
+# Large archive files
+*.zip
+*.tar.gz
+*.tar
+*.gz
